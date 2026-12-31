@@ -1,65 +1,61 @@
-<h1 align="center">Darwin Nifras</h1>
-<p align="center"><strong>Full-stack Developer</strong> · React &amp; Next.js · Offline-first web apps</p>
+# Darwin Nifras
 
-<p align="center">
-  <a href="https://darwinnifras.tech"><img src="https://img.shields.io/badge/Portfolio-darwinnifras.tech-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:johndarwinnifras@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.facebook.com/profile.php?id=100066357935539"><img src="https://img.shields.io/badge/Facebook-Message-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-</p>
+**Connected systems. Less manual work.**
 
----
+I build automations, AI assistants and web systems for businesses that still do too much by hand. Based in Iloilo City, Philippines.
 
-I build **offline-first web applications** that keep working when the network drops — tooling that field teams, LGUs, and small operations actually rely on. I like turning messy, real-world workflows into software that holds up under real conditions.
+[Portfolio](https://darwinnifras.tech) &nbsp; [LinkedIn](https://www.linkedin.com/in/darwin-nifras-50a88633a) &nbsp; [Email](mailto:johndarwinnifras@gmail.com)
 
-🎓 Finishing my **BS in Information Systems** at **West Visayas State University**, graduating **2026** · 📍 Iloilo, Philippines
+## Open source
 
-### 🛠️ Currently building
+Each one runs on your own computer without an API key, and says plainly what it can't do. The shops, customers and handbook in them are made up.
 
-- 🛰️ **PDRRMO Disaster Reporting** — digitizing the SitRep workflow across 43 municipalities, offline-first
-- 🗺️ **LOTIS** *(thesis)* — GIS-based emergency response with population vulnerability assessment
-- 🎯 **My portfolio** — case studies with live, interactive demos → **[darwinnifras.tech](https://darwinnifras.tech)**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Durwen21/no-source-no-answer"><img src="https://raw.githubusercontent.com/Durwen21/no-source-no-answer/main/docs/cover.jpg" alt="A chatbot answer beside the handbook page, with the proving sentence highlighted"></a>
+<h3><a href="https://github.com/Durwen21/no-source-no-answer">No source, no answer</a></h3>
+A chatbot for company documents. It shows the sentence behind every answer, or says it doesn't know.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Durwen21/approval-inbox"><img src="https://raw.githubusercontent.com/Durwen21/approval-inbox/main/docs/cover.jpg" alt="An inbox with a customer's email, a proposed refund and an approve button"></a>
+<h3><a href="https://github.com/Durwen21/approval-inbox">Approval inbox</a></h3>
+An AI agent prepares the refund. A person approves it, and it is paid once, even after a crash.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Durwen21/botproof"><img src="https://raw.githubusercontent.com/Durwen21/botproof/main/docs/cover.jpg" alt="A report listing the conversations a scripted demo chatbot got wrong"></a>
+<h3><a href="https://github.com/Durwen21/botproof">Botproof</a></h3>
+Tests a chatbot before customers do: broken promises, made-up numbers and leaked secrets.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Durwen21/planted-bugs"><img src="https://raw.githubusercontent.com/Durwen21/planted-bugs/main/docs/cover.jpg" alt="The same shopping basket twice. In one, a discount code was applied four times"></a>
+<h3><a href="https://github.com/Durwen21/planted-bugs">Planted bugs</a></h3>
+A shop broken 16 ways on purpose. Two ordinary tests noticed none; the full suite catches all 16.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Durwen21/coding-companion-vscodeext"><img src="https://raw.githubusercontent.com/Durwen21/coding-companion-vscodeext/main/docs/cover.jpg" alt="VS Code with a lesson asking what a short program will print"></a>
+<h3><a href="https://github.com/Durwen21/coding-companion-vscodeext">Coding Companion</a></h3>
+A VS Code tutor that asks what you think first, with 42 short lessons in six languages.
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-### 🧰 Tech stack
+## Built for real use
 
-**Frontend** &nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+- **[Rogers Manokan](https://darwinnifras.tech/work/rogers-manokan):** stock, deliveries and sales for a three-branch chicken business, in one set of books.
+- **[DRRM-ERS](https://darwinnifras.tech/work/drrm-ers):** disaster reports that wait out a lost signal. Designed for Iloilo Province's 43 municipalities; a five-municipality pilot budget is approved.
+- **[REVOLT Physics](https://darwinnifras.tech/work/revolt-physics):** 45 interactive physics lessons built around a town festival.
 
-**Backend &amp; Data** &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+The code for these is private. The links explain how each one works.
 
-**Offline &amp; Tooling** &nbsp;
-![IndexedDB](https://img.shields.io/badge/IndexedDB-FF6C37?style=flat-square&logo=databricks&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+## What I work with
 
-### 🚀 Featured projects
+TypeScript, Next.js, React, Node.js, PostgreSQL and Supabase. LangChain, LangGraph and Claude for AI. n8n for automation. Playwright for testing.
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🛰️ **PDRRMO Disaster Reporting** | Offline-first emergency-event platform digitizing SitRep across 43 municipalities | `Next.js` `PostgreSQL` `GIS` |
-| 🗺️ **LOTIS** *(thesis)* | GIS emergency response with population vulnerability + multi-role dashboards | `QGIS` `Next.js` `PostgreSQL` |
-| ⚛️ **Cry of Jelicuon** | Physics learning platform with 3D simulations & competency-mapped lessons | `Three.js` `React` `TypeScript` |
-| 🏢 **Cathy CCRMS** | Offline-first rental PWA — payments, contracts, unit lifecycle | `React` `IndexedDB` `Supabase` |
-| 🐔 **Poultry Distribution** | Ops dashboard — inventory, deliveries, sales, credit reconciliation | `React` `TypeScript` `Tailwind` |
-
-<div align="right"><sub>Full case studies with live demos → <a href="https://darwinnifras.tech">darwinnifras.tech</a></sub></div>
-
-### 📊 GitHub activity
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Durwen21&theme=gruvbox&border_radius=6&hide_border=true)
-
-</div>
-
----
-
-<p align="center"><sub>📧 johndarwinnifras@gmail.com &nbsp;·&nbsp; 📸 <a href="https://www.instagram.com/durrdurr_23/">@durrdurr_23</a> &nbsp;·&nbsp; 🌐 <a href="https://darwinnifras.tech">darwinnifras.tech</a></sub></p>
-<p align="center"><em>Building value, one solution at a time.</em></p>
+Have something your team still does by hand? [Tell me your problem](https://darwinnifras.tech/#contact).
