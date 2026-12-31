@@ -8,7 +8,7 @@ I build automations, AI assistants and web systems for businesses that still do 
 
 ## Open source
 
-Each one runs on your own computer without an API key, and says plainly what it can't do. The shops, customers and handbook in them are made up.
+You can try each one on your own computer without an API key, and each says plainly what it can't do. The shops, customers and handbook in them are made up.
 
 <table>
 <tr>
