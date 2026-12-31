@@ -8,7 +8,7 @@ I build automations, AI assistants and web systems for businesses that still do 
 
 ## Open source
 
-You can try each one on your own computer without an API key, and each says plainly what it can't do. The shops, customers and handbook in them are made up.
+You can try each one on your own computer without an API key, and each says plainly what it can't do. The shops, customers, handbook and money in them are made up.
 
 <table>
 <tr>
@@ -42,6 +42,9 @@ A shop broken 16 ways on purpose. Two ordinary tests noticed none; the full suit
 A VS Code tutor that asks what you think first, with 42 short lessons in six languages.
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Durwen21/peso-tracker"><img src="https://raw.githubusercontent.com/Durwen21/peso-tracker/main/docs/cover.jpg" alt="A budget app showing a total balance, accounts, budgets and spending in pesos"></a>
+<h3><a href="https://github.com/Durwen21/peso-tracker">Peso Tracker</a></h3>
+An expense and budget app for phone and computer. Balances are worked out from the entries, so they always add up.
 </td>
 </tr>
 </table>
