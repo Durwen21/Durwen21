@@ -18,8 +18,8 @@ You can try each one on your own computer without an API key, and each says plai
 A chatbot for company documents that shows the sentence behind every answer, or says it doesn't know.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Durwen21/boss-okay"><img src="https://raw.githubusercontent.com/Durwen21/boss-okay/main/docs/cover.jpg" alt="An inbox with a customer's email, a proposed refund and an approve button"></a>
-<h3><a href="https://github.com/Durwen21/boss-okay">Boss, Okay?</a></h3>
+<a href="https://github.com/Durwen21/agent-chat"><img src="https://raw.githubusercontent.com/Durwen21/agent-chat/main/docs/cover.jpg" alt="An inbox with a customer's email, a proposed refund and an approve button"></a>
+<h3><a href="https://github.com/Durwen21/agent-chat">Agent-Chat</a></h3>
 An AI agent prepares the refund. A person approves it, and it is paid once, even after a crash.
 </td>
 </tr>
